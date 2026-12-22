@@ -1,0 +1,53 @@
+{
+  "name": "bb-plugin-clay-chat",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Pavel Markov (https://github.com/markovpavel32)",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Clay Chat",
+    "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
+    "branding": {
+      "icon": "Minimize2"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "hono": "^4.11.9",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
+  "keywords": [
+    "bb-plugin",
+    "chat",
+    "composer",
+    "threads",
+    "loading"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markovpavel32/bb-plugin-clay-chat.git"
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "screenshots": [
+      "./screenshots/dark.jpg",
+      "./screenshots/light.jpg"
+    ]
+  }
+}
