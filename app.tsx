@@ -8,6 +8,7 @@ import {
   mountComposerState,
   updateComposerSdkState,
 } from "./composer-state";
+import { mountSendMenu } from "./send-menu";
 
 const ROOT_ATTRIBUTES = [
   "data-pfc-enabled",
@@ -97,5 +98,10 @@ export default definePluginApp((app) => {
   app.contentScripts.register({
     id: "prompt-form-compact-controller",
     mount: ({ signal }) => mountComposerState(signal),
+  });
+
+  app.contentScripts.register({
+    id: "clay-send-menu",
+    mount: ({ signal }) => mountSendMenu(signal),
   });
 });

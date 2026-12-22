@@ -183,3 +183,32 @@
     }
   }
 }
+
+/* Temporary invisible anchor so BB's native send options menu opens beside the
+   send button when a theme (for example Ryadom Clay) hides the chevron trigger
+   with display: none. Works on both desktop right-click and touch long-press. */
+[data-promptbox-send-menu] {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+[data-promptbox-send-menu][data-clay-send-menu-anchor="true"] {
+  position: relative;
+}
+
+[data-promptbox-send-menu][data-clay-send-menu-anchor="true"] > button:is([aria-label="Send options"], [aria-haspopup="menu"]) {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
