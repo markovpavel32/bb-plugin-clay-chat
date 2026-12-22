@@ -15,6 +15,8 @@ bb plugin install clay-chat@pavel-plugins
 
 Keep the conversation in view as you scroll through history. Focus the editor to write again. Plugin settings let you control compact sizing and automatic collapse separately.
 
+Right-click the Send button on desktop (or long-press it on touch screens) to open BB's native send options menu (`Queue`, `Save draft...`, `Send later...`), including when a theme such as Ryadom Clay hides the chevron trigger.
+
 During a thread switch, a placeholder covers the previous messages while the new conversation loads. It clears when the timeline is ready, on an error, or after a timeout. The placeholder does not change network speed.
 
 Disable Compact Prompt Form and Space Scope before using this plugin. The screenshots use Ryadom Clay and Clay Sidebar, both optional.
