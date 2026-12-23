@@ -1,7 +1,11 @@
-Keep the conversation in view as you scroll through history. Focus the editor to write again. Plugin settings let you control compact sizing and automatic collapse separately.
+## Read a long conversation
 
-During a thread switch, a placeholder covers the previous messages while the new conversation loads. It clears when the timeline is ready, on an error, or after a timeout. The placeholder does not change network speed.
+Scroll up to fold the composer and give the conversation more room. Focus the editor to write again. You can adjust compact sizing and automatic collapse separately in plugin settings.
 
-Disable Compact Prompt Form and Space Scope before using this plugin. The screenshots use Ryadom Clay and Clay Sidebar, both optional.
+## Switch between threads
 
-Requires BB 0.52 or later. No additional paid service is required.
+A placeholder covers the previous messages while the next conversation loads. It clears when the timeline is ready, an error occurs or the wait times out. This changes what you see during the switch. Network speed stays the same.
+
+Disable Compact Prompt Form and Space Scope before enabling Clay Chat. The screenshots also show Ryadom Clay and Clay Sidebar. Both are optional.
+
+Requires BB 0.52+. No additional paid service is required.

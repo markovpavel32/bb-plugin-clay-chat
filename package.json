@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-clay-chat",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "author": "Pavel Markov (https://github.com/markovpavel32)",
   "type": "module",
@@ -10,9 +10,9 @@
   },
   "bb": {
     "name": "Clay Chat",
-    "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
+    "description": "Fold the composer as you read and see when a new thread is loading.",
     "branding": {
-      "icon": "Minimize2"
+      "icon": "./icon.svg"
     },
     "server": "./server.ts",
     "app": "./app.tsx"
@@ -31,13 +31,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {},
-  "description": "Fold the composer while reading and see a loading placeholder when switching between conversations.",
+  "description": "Fold the composer as you read and see when a new thread is loading.",
   "keywords": [
     "bb-plugin",
-    "chat",
     "composer",
-    "threads",
-    "loading"
+    "scrolling",
+    "reading",
+    "loading",
+    "thread-switching"
   ],
   "repository": {
     "type": "git",
@@ -46,8 +47,8 @@
   "bbMarketplace": {
     "category": "thread-content",
     "screenshots": [
-      "./screenshots/dark.jpg",
-      "./screenshots/light.jpg"
+      "./screenshots/reading.jpg",
+      "./screenshots/dark.jpg"
     ]
   }
 }
